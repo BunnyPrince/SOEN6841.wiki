@@ -1,5 +1,5 @@
 # Chapter 1 and 2 exercices
-**date:** 1/28/2025
+**date:** 1/26/2025
 
 ### 1.1: It is said that government spending on IT is increasing as government departments take initiatives to improve customer service or have a wider reach of services. Find out what factors are responsible for the increase of  IT spending by government agencies. Also list and explain the three biggest IT projects undertaken by the federal government in recent times?
 
