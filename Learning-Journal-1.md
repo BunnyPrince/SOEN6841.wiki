@@ -57,9 +57,13 @@ I did some research on what model can be used for specific projects.
 
 
 ### Peer Interactions:
+This week, I formed two groups for each project. The first group was for topic analysis. We had a meeting at the end of the lecture to decide on which topic we should pick and which it is interesting to us. I learned that both of us worked on large group projects. We wanted to go in depth on how big companies manage big projects with a large team. We also discussed the team structure that the companies use to maintain and manage the project. The second group was for the big project that we will be doing this semester. We planned out when to meet and what we should bring to the meeting at the end of the lecture on Thursday. We decided that each of us will go through the topic given and select a few that interest us. We also talked a bit about the topic that was covered in the lecture. We compared our understanding of the estimation model. 
 
 ### Challenges Faced:
+The main challenge that I faced is understanding the FPA model. I didn’t understand what the functional point was and how to find the functional complexity.  The tables were a bit confusing. Furthermore, there are multiple formulas to remember. Memorizing these formulas will take me some time since this is my first time learning about it. 
 
 ### Personal development activities:
+In addition to research on the topic that I didn’t understand fully, I also asked my older sister what kind of model her company uses to estimate and plan their projects. I asked her to describe the steps that are taken and compared to the ones in the book. Furthermore, I started and finished the topic analysis for this coming Thursday.
 
 ### Goals for the Next Week:
+My aim, for this coming week, is to learn about Risk and Configuration Management. Additionally, I will start on the project initiation and Market analysis for the group project. Furthermore, we will start to discuss the Project pitch that is due in 2 weeks.
