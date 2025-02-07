@@ -1,7 +1,7 @@
-# Week 
-**Dates Rage of activities:** 
+# Week 3-4
+**Dates Rage of activities:** 26 Jan - 7 Feb 
 
-**Date of the journal:** 
+**Date of the journal:** 8 February
 
 ### Key Concepts Learned:
 
