@@ -1,11 +1,11 @@
-## Exercices
+## Exercises
 
-* [Exercice 1](https://github.com/BunnyPrince/SOEN6841/wiki/Exercice-1)
+* [Exercise 1](https://github.com/BunnyPrince/SOEN6841/wiki/Exercice-1)
 
 ## Journal entries
 
 * [Learning journal 1](https://github.com/BunnyPrince/SOEN6841/wiki/Learning-journal-1)
-
+* [Learning journal 2.1](https://github.com/BunnyPrince/SOEN6841/wiki/Learning-Journal-2.1)
 
 ## Activities
 
