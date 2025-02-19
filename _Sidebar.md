@@ -1,6 +1,7 @@
 ## Exercises
 
 * [Exercise 1](https://github.com/BunnyPrince/SOEN6841/wiki/Exercice-1)
+* [Exercise 2](https://github.com/BunnyPrince/SOEN6841/wiki/Exercice-2)
 
 ## Journal entries
 
