@@ -16,6 +16,7 @@
 
 * [Learning journal 4](https://github.com/BunnyPrince/SOEN6841/wiki/Learning-Journal-4)
 
+* [Final Reflection](https://github.com/BunnyPrince/SOEN6841/wiki/Final-Reflection)
 
 ## Activities
 
