@@ -13,7 +13,7 @@ Peer interaction was also a very important part of my learning. Class discussion
 
 Collaborative brainstorming, specifically for project deliverables and the pitch, allowed me to understand the different points of views. I also appreciated real-life examples from classmates, e.g., the application of Microsoft Project in monitoring and Gantt charts, that mapped theoretical learning to daily tools. My classmate explaining concepts with examples made it easier for me to understand.
 
-# ## Personal Growth:
+## Personal Growth:
 This course significantly improved me as a student and a future professional. I evolved from being unsure about some estimation techniques to using them with confidence in scenarios. By doing the project, It helped me improve my understanding, because of the hands- on experience. I improved in research practices—using articles and delving into scholarly materials to cover knowledge gaps.
 
 One of the areas of growth was understanding advanced project control techniques like EVM, schedule optimization, and resource leveling as compared to resource optimization. Reading these subjects outside of the classroom allowed me to develop critical thinking skills and autonomy in problem-solving. It also better prepared me to handle uncertainty because most project management choices rely on judgment and adaptability as compared to black-and-white answers.
